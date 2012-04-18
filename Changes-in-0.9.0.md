@@ -1,11 +1,15 @@
+All old input and output files will no longer work in 0.9.0. This is not
+ideal, but there were several changes I had to make that were better to do
+prior to releasing the code to fix once and for all. Once the code is
+released, I will make sure I always try and maintain backward compatibility.
+
+Similarly, all the old dust files need to be updated. If I previously sent you
+a dust file, let me know, and I'll send you an updated version. If you
+generated a dust file yourself, you will need to re-generate it once you have
+updated Hyperion.
+
 Changes in the API
 ------------------
-
-* The most important change is that old input and output files will no longer
-  work, and you will need to re-run models. This is not ideal, but there were
-  several changes I had to make that were better to do prior to releasing the
-  code - but once the code is released, I'll make sure I always try and
-  maintain backward compatibility.
 
 * When post-processing the results, you should no longer use the ``Model``
   class to read in the output, but the ``ModelOutput`` class::
@@ -68,7 +72,7 @@ Changes in the API
   arguments for this class are now ``(nu, albedo, chi)``, instead of 
   ``(wav, chi, albedo)``.
 
-* ``SimpleSphericalDust`` has been renamed to ``TtsreDust``
+* ``SimpleSphericalDust`` has been renamed to ``TTsreDust``
 
 * There is a new class named ``HenyeyGreensteinDust``, which takes
   ``(nu, albedo, chi, g, p_lin_max)``.
