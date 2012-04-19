@@ -4,7 +4,7 @@ implement some useful features. Since I am breaking backward compatibility, I
 tried to make as many of the big changes as possible in this version, so as
 not to have to make any major changes to the API in future.
 
-As a result, ll old input and output files will no longer work in 0.8.5.
+As a result, old input and output files will no longer work in 0.8.5.
 Similarly, all the old dust files need to be updated. If I previously sent you
 a dust file, let me know, and I'll send you an updated version. If you
 generated a dust file yourself, you will need to re-generate it once you have
