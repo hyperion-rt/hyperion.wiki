@@ -9,3 +9,9 @@ sudo apt-get install gfortran
 sudo apt-get install hdf5-tools
 sudo apt-get install libhdf5-serial-dev
 ```
+
+Tried with:
+
+```
+sudo apt-get install libmpich2-dev libhdf5-serial-dev
+```
